@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Accessories - Catalog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #FDFBF9;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* HEADER TOKO */
+        .brand-header {
+            text-align: center;
+            padding: 25px 15px;
+            background: #ffffff;
+            border-bottom: 1px solid #f2ede7;
+        }
+        .brand-header h1 {
+            margin: 0;
+            font-size: 22px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #4A3E3D;
+        }
+        .brand-header p {
+            margin: 5px 0 0 0;
+            font-size: 11px;
+            color: #9A8887;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* AREA UTAMA (DIPATOK SEPERTI LAYAR HP) */
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 20px 12px 100px 12px;
+            box-sizing: border-box;
+        }
+
+        /* KUNCI UTAMA: DESAIN GRID 2 KOLOM BERDAMPINGAN */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Membagi 2 kolom sama rata */
+            gap: 12px; /* Jarak antar kotak produk */
+        }
+
+        /* KARTU PRODUK GAYA INSTAGRAM */
+        .grid-card {
+            background: #ffffff;
+            border: 1px solid #f2ede7;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .grid-image {
+            width: 100%;
+            height: 180px; /* Tinggi foto dibuat kotak */
+            object-fit: cover;
+        }
+        .grid-info {
+            padding: 10px;
+            text-align: center;
+        }
+        .grid-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #4A4A4A;
+            margin-bottom: 4px;
+            /* Membatasi teks maksimal 2 baris agar tetap rapi */
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            height: 36px; 
+        }
+        .grid-price {
+            font-size: 13px;
+            color: #D4A373;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .btn-grid-beli {
+            display: block;
+            text-decoration: none;
+            background: #4A3E3D;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 8px 0;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background 0.2s;
+        }
+
+        /* FOOTER HITAM ELEGAN */
+        .footer-minimalis {
+            background: #2B2322;
+            color: #f7f5f2;
+            padding: 35px 20px 100px 20px;
+            text-align: center;
+            font-size: 13px;
+        }
+        .footer-text {
+            max-width: 450px;
+            margin: 0 auto 20px auto;
+            color: #C5B9B7;
+            line-height: 1.6;
+        }
+        .footer-social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+        .footer-social-icons a {
+            color: #f7f5f2;
+            font-size: 18px;
+        }
+        .footer-social-icons a:hover {
+            color: #D4A373;
+        }
+
+        /* WA MELAYANG FIX DI BAWAH */
+        .footer-sticky-wa {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: #ffffff;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 -3px 10px rgba(0,0,0,0.05);
+            z-index: 1000;
+        }
+        .btn-sticky-wa {
+            display: inline-block;
+            width: 100%; max-width: 455px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="brand-header">
+        <h1>Aura Accessories</h1>
+        <p>Handmade & Aesthetic Jewelry</p>
+    </div>
+
+    <div class="container">
+        <div class="product-grid">
+            
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400" alt="Cincin">
+                <div class="grid-info">
+                    <div class="grid-title">Aesthetic Pearl Ring Set (Isi 3)</div>
+                    <div class="grid-price">Rp 35.000</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Pearl%20Ring%20Set" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400" alt="Kalung">
+                <div class="grid-info">
+                    <div class="grid-title">Korean Daisy Chain Necklace</div>
+                    <div class="grid-price">Rp 49.000</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Daisy%20Chain%20Necklace" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400" alt="Anting">
+                <div class="grid-info">
+                    <div class="grid-title">Minimalist Gold Drop Earrings</div>
+                    <div class="grid-price">Rp 29.000</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Gold%20Drop%20Earrings" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400" alt="Gelang">
+                <div class="grid-info">
+                    <div class="grid-title">Handmade Colorful Beads Bracelet</div>
+                    <div class="grid-price">Rp 19.500</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Beads%20Bracelet" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400" alt="Tas">
+                <div class="grid-info">
+                    <div class="grid-title">Aesthetic Canvas Totebag Eco</div>
+                    <div class="grid-price">Rp 55.000</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Canvas%20Totebag" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+            <div class="grid-card">
+                <img class="grid-image" src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=400" alt="Kacamata">
+                <div class="grid-info">
+                    <div class="grid-title">Vintage Retro Sunglasses Retro</div>
+                    <div class="grid-price">Rp 42.000</div>
+                    <a href="https://wa.me/628123456789?text=Mau%20order%20Retro%20Sunglasses" class="btn-grid-beli" target="_blank">Beli</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer-minimalis">
+        <p class="footer-text"><strong>About Aura:</strong> Kami menghadirkan perhiasan buatan tangan berkualitas tinggi untuk menunjang penampilan harianmu agar terlihat lebih manis dan estetik.</p>
+        <div class="footer-social-icons">
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p style="font-size: 11px; color: #7A6B6A;">&copy; 2026 Aura Accessories. All Rights Reserved.</p>
+    </footer>
+
+    <div class="footer-sticky-wa">
+        <a href="https://wa.me/628123456789" class="btn-sticky-wa" target="_blank">
+            💬 Tanya Admin / Konsultasi Desain
+        </a>
+    </div>
+
+</body>
+</html>
